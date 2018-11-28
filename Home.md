@@ -1,4 +1,4 @@
-# Team Info
+# E5 Team Info
 ## Team Leader
 ### 김우경
 * Mail: mj9926@naver.com

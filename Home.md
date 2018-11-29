@@ -43,3 +43,4 @@
 * 서성윤 - math
 * 오승진 - data structure
 * 허종원 - sorting algorithms
+* Group docs is on the above google drive url

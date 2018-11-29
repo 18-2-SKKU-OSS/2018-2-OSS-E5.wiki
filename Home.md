@@ -35,6 +35,7 @@
 * 활동방법 및 계획 정리
 * 팀원 개별적으로 할 수 있는 것들 정리
 * 활동 시 이슈내용 및 고려사항 정리
+* aws 실습 완료 (url: http://18.188.210.204/wordpress/?p=3&preview=true)
 * Group docs is on the above google drive url
 ## Nov 27th
 * 구현된 알고리즘 목록 정리

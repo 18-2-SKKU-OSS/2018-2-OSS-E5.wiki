@@ -6,4 +6,9 @@
 1. [Linear_Regression.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/1.%20Linear_Regression.py) 번역완료. 함수 단순화. 
 2. [Logistic_Regression.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/2.%20Logistic_Regression.py) 함수설명 추가. 함수 수정.
 3. [Machin_Learning _Readme.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/Machine_Learning_ReadMe.md) 선형회귀와 로지스틱 회귀 설명 추가.
-      
+
+## Deec 03 (Mon)
+### `kwk2696` (김우경)
+1. [perceptron.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/3.%20perceptron.py) 함수설명 추가. 
+2. [scoring_function.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/0.%20scoring_functions.py) 함수설명 추가
+3. [Logistic_Regression.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/2.%20Logistic_Regression.py) 함수설명 추가. 

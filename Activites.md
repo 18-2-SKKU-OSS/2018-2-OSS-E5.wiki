@@ -15,6 +15,10 @@
 4. [Machin_Learning _Readme.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/Machine_Learning_ReadMe.md) 퍼세트론 이론 추가
 
 ## Deec 04 (Tue)
+### `kwk2696` (김우경)
+1. [binary_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/2.%20binary_search.py) 함수설명 추가 및 코드 수정
+2. [linear_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/1.%20linear_search.py) 함수설명 추가
+3. [search readmd.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/README.md) 탐색 알고리즘 readme.md파일추가
 ### `Pleiadex` (서성윤)
 1. [absMin.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/absMin.py) 함수 비교연산자 수정.
 ### `HeoJongWon` (허종원)

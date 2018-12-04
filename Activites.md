@@ -16,4 +16,4 @@
 
 ## Deec 04 (Tue)
 ### `Pleiadex` (서성윤)
-1. [absMin.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/3.%20perceptron.py) 함수 비교연산자 수정.
+1. [absMin.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/absMin.py) 함수 비교연산자 수정.

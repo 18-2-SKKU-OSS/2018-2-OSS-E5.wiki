@@ -17,3 +17,6 @@
 ## Deec 04 (Tue)
 ### `Pleiadex` (서성윤)
 1. [absMin.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/absMin.py) 함수 비교연산자 수정.
+### `HeoJongWon` (허종원)
+1. [selection_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/tree/master/sorts/selection_sort.py) 함수설명 추가. 번역완료.for문추가를 통한 반복
+2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README 제작 및 수정

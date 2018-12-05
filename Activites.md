@@ -7,14 +7,14 @@
 2. [Logistic_Regression.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/2.%20Logistic_Regression.py) 함수설명 추가. 함수 수정.
 3. [Machin_Learning _Readme.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/Machine_Learning_ReadMe.md) 선형회귀와 로지스틱 회귀 이론 추가.
 
-## Deec 03 (Mon)
+## Dec 03 (Mon)
 ### `kwk2696` (김우경)
 1. [perceptron.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/3.%20perceptron.py) 함수설명 추가. 번역완료.
 2. [scoring_function.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/0.%20scoring_functions.py) 함수설명 추가
 3. [Logistic_Regression.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/2.%20Logistic_Regression.py) 함수설명 추가.
 4. [Machin_Learning _Readme.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/Machine_Learning_ReadMe.md) 퍼세트론 이론 추가
 
-## Deec 04 (Tue)
+## Dec 04 (Tue)
 ### `kwk2696` (김우경)
 1. [binary_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/2.%20binary_search.py) 함수설명 추가 및 코드 수정
 2. [linear_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/1.%20linear_search.py) 함수설명 추가
@@ -24,3 +24,8 @@
 ### `HeoJongWon` (허종원)
 1. [selection_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/tree/master/sorts/0.Selection_sort.py) 함수설명 추가. 번역완료.for문추가를 통한 반복
 2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README 제작 및 수정
+
+## Dec 05 (Wed)
+### `HeoJongWon` (허종원)
+1. [1.Bubble_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/tree/master/sorts/1.Bubble_sort.py) 함수설명 추가. 번역완료.
+2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README insertion 사진추가 및 수정

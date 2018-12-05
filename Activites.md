@@ -28,4 +28,4 @@
 ## Dec 05 (Wed)
 ### `HeoJongWon` (허종원)
 1. [Bubble_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/tree/master/sorts/1.Bubble_sort.py) 함수설명 추가. 번역완료.
-2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README insertion 사진추가 및 수정
+2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README에 selection sort,insertion sort사진추가 및 수정

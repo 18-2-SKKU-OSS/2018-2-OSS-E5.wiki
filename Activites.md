@@ -26,6 +26,11 @@
 2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README 제작 및 수정
 
 ## Dec 05 (Wed)
+### `kwk2696` (김우경)
+1. [sentinel_linear_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/1-1.%20sentinel_linear_search.py) 함수설명 추가.
+2. [jump_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/4.%20jump_search.py) 함수설명 추가, 메인 함수 추가.
+3. [quick_select.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/5.%20quick_select.py) 함수설명 추가. 미완.
+4. [readme.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/README.md) 시간복잡도 추가. 
 ### `HeoJongWon` (허종원)
 1. [Bubble_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/tree/master/sorts/1.Bubble_sort.py) 함수설명 추가. 번역완료.
 2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README에 selection sort,insertion sort사진추가 및 수정

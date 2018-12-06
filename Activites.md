@@ -34,3 +34,9 @@
 ### `HeoJongWon` (허종원)
 1. [Bubble_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/tree/master/sorts/1.Bubble_sort.py) 함수설명 추가. 번역완료.
 2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README에 selection sort,insertion sort사진추가 및 수정
+
+## Dec 06 (Thu)
+### `kwk2696` (김우경)
+1. [fibonacci_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/6.%20fibonacci_search.py) 피보나치 탐색 코드 추가.
+2. [exponential_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/7.%20expoential_search.py) 지수 탐색 코드 추가. 
+3. [readme.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/README.md) 피보나치 탐색, 지수 탐색 설명 추가

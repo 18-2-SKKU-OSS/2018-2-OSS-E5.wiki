@@ -47,5 +47,5 @@
 ## Dec 07 (Fri)
 ### `HeoJongWon` (허종원)
 1. [Merge_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/3.Merge_sort.py) 함수설명 추가. 번역완료.
-1. [Merge_sort_Version_2.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/3.Merge_sort_Version_2.py) 함수설명 추가. 번역완료. Main 함수를 추가를 통한 함수만 있는 코드 보완
-2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README에 Insertion,Selection,Bubble,Merge Sort 작동 action 을 보기 위한 toptal 사이트 연결 링크 작성 
+2. [Merge_sort_Version_2.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/3.Merge_sort_Version_2.py) 함수설명 추가. 번역완료. Main 함수를 추가를 통한 함수만 있는 코드 보완
+3. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README에 Insertion,Selection,Bubble,Merge Sort 작동 action 을 보기 위한 toptal 사이트 연결 링크 작성 

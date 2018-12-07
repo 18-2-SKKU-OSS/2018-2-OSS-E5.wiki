@@ -15,6 +15,10 @@
 2. [scoring_function.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/0.%20scoring_functions.py) 함수설명 추가
 3. [Logistic_Regression.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/2.%20Logistic_Regression.py) 함수설명 추가.
 4. [Machin_Learning _Readme.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/Machine_Learning_ReadMe.md) 퍼세트론 이론 추가
+### `parkgwanjong` (박관종)
+1. [matrix_multiplication_addition.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/matrix/) 함수 번역 추가
+2. [test.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/linear_algebra_python/tests.py) 함수 번역 완료 및 설명 추가
+3. [quine_mc_cluskey.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/boolean_algebra/quine_mc_cluskey.py)  함수 번역 및 설명 추가, 디렉토리 위치 이동
 
 ## Dec 04 (Tue)
 ### `kwk2696` (김우경)
@@ -26,7 +30,11 @@
 ### `HeoJongWon` (허종원)
 1. [Selection_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/tree/master/sorts/0.Selection_sort.py) 함수설명 추가. 번역완료.for문추가를 통한 반복
 2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README 제작 및 수정
-
+### `parkgwanjong` (박관종)
+1. [ftp_client_server.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/networking/file_transfer_protocol/ftp_client_server.py)  함수 번역 완료
+2. [ftp_send_receive.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/networking/file_transfer_protocol/ftp_send_receive.py)  함수 번역 완료
+3. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/dead57b148dbe3051dc285c9e456629abce43cad/project_euler/README.md) project_euler 디렉토리에 있는 README.md 파일 번역
+4. continued...
 ## Dec 05 (Wed)
 ### `kwk2696` (김우경)
 1. [sentinel_linear_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/1-1.%20sentinel_linear_search.py) 함수설명 추가.

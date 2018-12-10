@@ -70,3 +70,9 @@
 1. [Counting_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/5.Counting_sort.py) 함수설명 추가. 번역완료.
 2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README에 Counting Sort에 관한 설명 및 사진추가
 3. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/linear_algebra_python/README.md) parkgwanjong의 issue에 대한 해결을 위해 ReadMe 형식 수정
+
+## Dec 09 (Mon)
+### `HeoJongWon` (허종원)
+1. [Quick_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/6.Quick_sort.py) 함수설명 추가. 번역완료.
+2. [Quick_sort_partition.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/6.Quick_sort_partition.py) 함수설명 추가. 번역완료.
+3. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/linear_algebra_python/README.md) 

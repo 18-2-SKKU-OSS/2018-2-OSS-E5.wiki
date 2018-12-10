@@ -75,6 +75,7 @@
 ## Dec 10 (Mon)
 ### `kwk2696` (김우경)
 1. [sort_readme.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sort readme.md 한국어 번역
+2. [ML_readme.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/README.md) ML readme.md 한국어 번역
 ### `HeoJongWon` (허종원)
 1. [Quick_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/6.Quick_sort.py) 함수설명 추가. 번역완료.
 2. [Quick_sort_partition.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/6.Quick_sort_partition.py) 함수설명 추가. 번역완료.

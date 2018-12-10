@@ -62,6 +62,10 @@
 4. [Tree_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/4.Tree_sort.py) 함수설명 추가. 번역완료. Main 함수를 추가를 통한 함수만 있는 코드 보완
 
 ## Dec 08 (Sat)
+### `kwk2696` (김우경)
+1. [ternary_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/8.%20ternary_search.py) 삼분 탐색 설명 추가.
+2. [readme_eng.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/README_eng.md) readme.md 영어 버전 생성
+3. [readme.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/README.md) readme.md 한국어 버전 생성
 ### `HeoJongWon` (허종원)
 1. [Counting_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/5.Counting_sort.py) 함수설명 추가. 번역완료.
 2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README에 Counting Sort에 관한 설명 및 사진추가

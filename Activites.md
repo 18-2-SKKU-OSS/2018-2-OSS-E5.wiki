@@ -25,16 +25,17 @@
 1. [binary_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/2.%20binary_search.py) 함수설명 추가 및 코드 수정
 2. [linear_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/1.%20linear_search.py) 함수설명 추가
 3. [search readmd.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/README.md) 탐색 알고리즘 readme.md파일추가
+### `parkgwanjong` (박관종)
+1. [ftp_client_server.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/networking/file_transfer_protocol/ftp_client_server.py)  함수 번역 완료
+2. [ftp_send_receive.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/networking/file_transfer_protocol/ftp_send_receive.py)  함수 번역 완료
+3. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/dead57b148dbe3051dc285c9e456629abce43cad/project_euler/README.md) project_euler 디렉토리에 있는 README.md 파일 번역
 ### `Pleiadex` (서성윤)
 1. [absMin.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/absMin.py) 함수 비교연산자 수정.
 ### `HeoJongWon` (허종원)
 1. [Selection_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/tree/master/sorts/0.Selection_sort.py) 함수설명 추가. 번역완료.for문추가를 통한 반복
 2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README 제작 및 수정
-### `parkgwanjong` (박관종)
-1. [ftp_client_server.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/networking/file_transfer_protocol/ftp_client_server.py)  함수 번역 완료
-2. [ftp_send_receive.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/networking/file_transfer_protocol/ftp_send_receive.py)  함수 번역 완료
-3. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/dead57b148dbe3051dc285c9e456629abce43cad/project_euler/README.md) project_euler 디렉토리에 있는 README.md 파일 번역
-4. continued...
+
+
 ## Dec 05 (Wed)
 ### `kwk2696` (김우경)
 1. [sentinel_linear_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/1-1.%20sentinel_linear_search.py) 함수설명 추가.

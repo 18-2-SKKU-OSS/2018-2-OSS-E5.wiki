@@ -104,9 +104,9 @@
 10. [bpnn.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/commit/4748ae9c43acfa4f27a3576692e7c4f284472e76) 함수 번역
 11. [convolution_neural_network.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/commit/af5d86a010fba7bcf79ef87ee0a23f161a86af40) 함수 번역
 12. [perceptron.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/commit/144b20a3d0e2d43021d3b868bcec5829a6ecfac9) 함수 번역
-13. [neural_network 디렉토리에 있는 파일들을 machine_learning 디렉토리 안에 속하도록 병합 -파일대분류(가독성)]
-14. [boolean_algebra 디렉토리에 있는 파일을 Maths/boolean_algebra 위치에 속하도록 병합 - 파일대분류(가독성)]
-15. [file_transfter_protocol 디렉토리에 있는 파일들을 networking 디렉토리 안에 속하도록 병합-파일대분류(가독성)]
+13. [neural_network] 디렉토리에 있는 파일들을 machine_learning 디렉토리 안에 속하도록 병합 -파일대분류(가독성)]
+14. [boolean_algebra] 디렉토리에 있는 파일을 Maths/boolean_algebra 위치에 속하도록 병합 - 파일대분류(가독성)]
+15. [file_transfter_protocol] 디렉토리에 있는 파일들을 networking 디렉토리 안에 속하도록 병합-파일대분류(가독성)]
 16. [tower_of_hanoi.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/commit/634d4bef4d6c1cb729f9b882ea311b43f49218e3) 함수 설명 및 파일 위치 이동 (가독성)
 17. [Lib.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/commit/25d172e31a57083c7474cb33316a3240c101b27c) 함수 번역 및 설명
 18. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/commit/130a6635fab21fc7b0f30c575a81f151e5610541) 번역추가(선형대수학파트)

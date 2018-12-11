@@ -1,7 +1,7 @@
 # 매일 같이 활동한 내용 기록지
 
 ***
-## DEC 02 (Sun)
+## Dec 02 (Sun)
 ### `kwk2696` (김우경)
 1. [Linear_Regression.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/1.%20Linear_Regression.py) 번역완료. 함수 단순화. 
 2. [Logistic_Regression.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/2.%20Logistic_Regression.py) 함수설명 추가. 함수 수정.
@@ -111,3 +111,7 @@
 5. [ducci.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/ducci.py) ducci 수열 함수 추가 및 주석 작성.
 6. [factorial_iteraton.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/factorial_iteration.py) 반복을 통한 피보나치 수 계산 함수 추가. 문법 오류 수정. 주석 추가
 7. [magic_square.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/magic_square.py) 마방진 함수 추가. 주석으로 인한 오류 수정.
+
+### `HeoJongWon` (허종원)
+1. [Heap_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/7.Heap_sort.py) 함수설명 추가. 번역완료.
+2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/linear_algebra_python/README.md) Heap Sort 내용 추가 

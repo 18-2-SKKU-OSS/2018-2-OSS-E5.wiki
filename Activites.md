@@ -173,7 +173,7 @@
 ### `HeoJongWon` (허종원)
 1. [Heap_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/7.Heap_sort.py) 함수설명 추가. 번역완료.
 2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/linear_algebra_python/README.md) Heap Sort 내용 추가 
-### 'oiu7934' (오승진)
+### `oiu7934` (오승진)
 1.[trie.py](http://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/data_structures/trie/trie.py) 주석 추가
 2.[array.py](http://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/data_structures/array.py) 함수 및 주석 추가
 3.[graph.py](http://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/data_structures/graph/trie.py) 주석 추가

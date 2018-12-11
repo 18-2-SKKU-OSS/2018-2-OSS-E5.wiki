@@ -112,7 +112,7 @@
 18. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/commit/130a6635fab21fc7b0f30c575a81f151e5610541) 번역추가(선형대수학파트)
 19. [linear_algebra_python 디렉토리에 있는 파일들을 Maths/linear_algebra_python 위치에 속하도록 병합 - 파일대분류(가독성)]
 
-###'oiu7934' (오승진)
+### 'oiu7934' (오승진)
 1.[stack.py](http://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/data_structures/stacks/stack.py) 주석 추가
 2.[singly_linked_list.py](http://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/data_structures/linked_list/singly_linked_list.py) 주석 추가
 3.[basic_binary_tree.py](http://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/data_structures/binary tree/basic_basic_tree.py) 주석 추가 

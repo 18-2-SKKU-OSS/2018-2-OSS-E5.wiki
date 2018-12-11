@@ -103,6 +103,9 @@
 4. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/ciphers/README.md) Cipers 폴더를 위한 README 새로 추가
 
 ## Dec 11 (Tue)
+### `kwk2696` (김우경)
+1. [k_means_clust.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/4.%20k_means_clust.py) 번역 완료. 
+2. [decision_tree.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/5.%20decision_tree.py) 함수 설명 추가.
 ### `Pleiadex` (서성윤)
 1. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/README.md) Maths 폴더의 Readme 추가. 이 폴더에 있는 함수들에 대한 설명과 사진을 추가함. 마크다운 형식 연습.
 2. [ReadMe_ko.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/ReadMe_ko.md) Maths 폴더의 README.md 한글 번역본 작성. 함수 설명을 모두 번역함.
@@ -111,7 +114,6 @@
 5. [ducci.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/ducci.py) ducci 수열 함수 추가 및 주석 작성.
 6. [factorial_iteraton.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/factorial_iteration.py) 반복을 통한 피보나치 수 계산 함수 추가. 문법 오류 수정. 주석 추가
 7. [magic_square.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/magic_square.py) 마방진 함수 추가. 주석으로 인한 오류 수정.
-
 ### `HeoJongWon` (허종원)
 1. [Heap_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/7.Heap_sort.py) 함수설명 추가. 번역완료.
 2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/linear_algebra_python/README.md) Heap Sort 내용 추가 

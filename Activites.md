@@ -43,27 +43,28 @@
 1. [sentinel_linear_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/1-1.%20sentinel_linear_search.py) 함수설명 추가.
 2. [jump_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/4.%20jump_search.py) 함수설명 추가, 메인 함수 추가.
 3. [quick_select.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/5.%20quick_select.py) 함수설명 추가. 미완.
-4. [readme.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/README.md) 시간복잡도 추가. 
-### `HeoJongWon` (허종원)
-1. [Bubble_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/tree/master/sorts/1.Bubble_sort.py) 함수설명 추가. 번역완료.
-2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README에 selection sort,insertion sort사진추가 및 수정
+4. [readme.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/README.md) 시간복잡도 추가.
 ### 'Pleiadex' (서성윤)
 1. [abs.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/abs.py) 주석 추가.
 2. [FindMin.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/FindMin.py) 주석추가
 3. [FindMax.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/FindMax.py) 제목 및 주석추가, 반환 타입 변경
 4. [fibonacci_sequence_recursion.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/fibonacci_sequence_recursion.py) 피보나치 수열 출력 방법 수정, 주석추가, 반환 타입 변경, 메인 함수 수정
 5. [modular_exponential.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/modular_exponential.py) 코드 설명 추가
+### `HeoJongWon` (허종원)
+1. [Bubble_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/tree/master/sorts/1.Bubble_sort.py) 함수설명 추가. 번역완료.
+2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README에 selection sort,insertion sort사진추가 및 수정
+
  
 ## Dec 06 (Thu)
 ### `kwk2696` (김우경)
 1. [fibonacci_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/6.%20fibonacci_search.py) 피보나치 탐색 코드 추가.
 2. [exponential_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/7.%20expoential_search.py) 지수 탐색 코드 추가. 
 3. [readme.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/README.md) 피보나치 탐색, 지수 탐색 설명 추가
+### 'Pleiadex' (서성윤)
+1. [FindMin.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/FindMin.py) 주석 수정.
 ### `HeoJongWon` (허종원)
 1. [Insertion_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/2.Insertion_sort.py) 함수설명 추가. 번역완료.
 2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README에 Merge sort사진추가 및 수정
-### 'Pleiadex' (서성윤)
-1. [FindMin.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/FindMin.py) 주석 수정.
 
 ## Dec 07 (Fri)
 ### `HeoJongWon` (허종원)
@@ -77,14 +78,15 @@
 1. [ternary_search.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/8.%20ternary_search.py) 삼분 탐색 설명 추가.
 2. [readme_eng.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/README_eng.md) readme.md 영어 버전 생성
 3. [readme.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/searches/README.md) readme.md 한국어 버전 생성
-### `HeoJongWon` (허종원)
-1. [Counting_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/5.Counting_sort.py) 함수설명 추가. 번역완료.
-2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README에 Counting Sort에 관한 설명 및 사진추가
-3. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/linear_algebra_python/README.md) parkgwanjong의 issue에 대한 해결을 위해 ReadMe 형식 수정
 ### 'Pleiadex' (서성윤)
 1. [tower_of_hanoi.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/tower_of_hanoi.py) 재귀적 흐름을 설명하는 주석 추가
 2. [find_hcf.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/find_hcf.py) input 형식 수정. 주석 추가
 3. [greater_common_divisor.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/greater_common_divisor.py) 유클리드 방법으로 최대공약수 찾는 알고리즘 설명 주석 추가. 예외처리 수정. 메인에서 결과 출력 형식 수정.
+### `HeoJongWon` (허종원)
+1. [Counting_sort.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/5.Counting_sort.py) 함수설명 추가. 번역완료.
+2. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/sorts/README.md) sorts 탭의 README에 Counting Sort에 관한 설명 및 사진추가
+3. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/linear_algebra_python/README.md) parkgwanjong의 issue에 대한 해결을 위해 ReadMe 형식 수정
+
 
 ## Dec 9 (Sun)
 ### `Pleiadex` (서성윤)

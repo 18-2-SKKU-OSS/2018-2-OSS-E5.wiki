@@ -155,6 +155,13 @@
 ### `kwk2696` (김우경)
 1. [k_means_clust.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/4.%20k_means_clust.py) 번역 완료. 
 2. [decision_tree.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/machine_learning/5.%20decision_tree.py) 함수 설명 추가.
+### `parkgwanjong` (박관종)
+1. [playfair_cipher.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/ciphers/playfair_cipher.py) 함수 설명
+2. [brute_force_caesar_cipher.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/ciphers/brute_force_caesar_cipher.py)  함수 설명
+3. [caesar_cipher.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/ciphers/caesar_cipher.py) 함수 설명
+4. [xor_cipher.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/ciphers/xor_cipher.py)  함수 설명 및 번역
+5. [transposition_cipher.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/ciphers/transposition_cipher.py) 함수 설명
+6. [simple_substitution_cipher.py](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/ciphers/simple_substitution_cipher.py) 함수 설명
 ### `Pleiadex` (서성윤)
 1. [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/README.md) Maths 폴더의 Readme 추가. 이 폴더에 있는 함수들에 대한 설명과 사진을 추가함. 마크다운 형식 연습.
 2. [ReadMe_ko.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E5/blob/master/Maths/ReadMe_ko.md) Maths 폴더의 README.md 한글 번역본 작성. 함수 설명을 모두 번역함.
